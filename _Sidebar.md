@@ -1,9 +1,9 @@
 ### Player Guide
 
 * [Home](Home)
-* [Getting Started](Getting-Started)
-* [Your First Tome](Your-First-Tome)
-* [Using the Altar](Using-The-Altar)
+* [The Enchanting Altar](Enchanting-Altar)
+* [Tomes & Ruins](Tomes)
+* [Enchant Menu](Enchant-Menu)
 * [Powering Your Altar](Powering-Your-Altar)
 * [The New Rules](The-New-Rules)
 * [Configuration](Configuration)
