@@ -46,4 +46,4 @@ Library: Contains bookshelves and connects to the Magic section. Sometimes, you 
 
 Magic: This is the final section a chance to spawn an Enchanting Altar. On rare occasions (`5%` chance), this Altar will be pre-activated and already have an Enchanted Tome on it for you to take.
 
-➡️ Next Page: [3. The Enchant Menu GUI](Enchant-Menu)
+➡️ Next Page: [The Enchant Menu GUI](Enchant-Menu)
