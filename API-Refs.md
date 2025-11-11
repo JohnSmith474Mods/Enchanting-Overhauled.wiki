@@ -20,6 +20,7 @@ Defines a single block type or tag that provides power.
 |`blocks`|Block ID or Tag|A single block ID (`"minecraft:bookshelf"`), a list of IDs (`["id1", "id2"]`), or a block tag (`"#minecraft:logs"`).|
 |`power`|Integer|The base amount of power this block provides.|
 |`bonuses`|Optional<List<PowerBonus>>|A list of conditional bonuses to apply to the base power.|
+
 \
 \
 \
