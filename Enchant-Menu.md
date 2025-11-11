@@ -1,4 +1,4 @@
-# 3. The Enchant Menu GUI
+# The Enchant Menu GUI
 
 Right-clicking an Activated Altar (one with a Tome placed on it) will open the new Enchant Menu. This is where all enchanting, transferring, and upgrading now takes place.
 
@@ -31,4 +31,4 @@ On the right, you will see three slots, which offer three distinct actions. The 
 Above the item slots you will find a fourth button:
 * **"Turn a Page"**: Don't like the three options you see? You can click the "Turn a Page" button (the book icon on the left) to reroll the "Apply" and "Upgrade" options. This costs a small amount of Lapis and XP.
 
-➡️ Next Page: [4. Enchantment Themes](https://github.com/JohnSmith474Mods/Enchanting-Overhauled/wiki/Enchantment-Themes)
+➡️ Next Page: [Enchantment Themes](https://github.com/JohnSmith474Mods/Enchanting-Overhauled/wiki/Enchantment-Themes)
