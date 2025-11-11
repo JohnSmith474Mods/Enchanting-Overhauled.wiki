@@ -2,7 +2,7 @@
 
 Welcome, adventurer! You've noticed the world of enchanting has changed. The old table is gone, anvils work differently, and new, powerful items are hidden across the lands. This wiki is your guide to mastering the new **Enchanting Altar** and all its mechanics.
 
-If you're feeling lost, you're in the right place. Let's begin!
+If you're feeling lost, you're in the right place. **Be warned however, the wiki will hidden secrets**. Let's begin!
 
 **Navigation**
 * [Getting Started: The Enchanting Altar](Getting-Started)
