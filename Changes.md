@@ -1,4 +1,4 @@
-# 5. The New Rules: Balance & Anvil Changes
+# The New Rules: Balance & Anvil Changes
 
 The new enchanting system also comes with a host of balance changes and a complete rework of the anvil.
 
@@ -33,4 +33,4 @@ The Anvil has been cut off from the arcane. It is now a purely physical tool for
 * **XP Curve**: The player XP curve has been adjusted. You'll reach higher levels much faster.
 * **New Advancement**: You will earn the "Look... Away..." advancement for activating an Enchanting Altar for the first time.
 
-➡️ Next Page: [6. Configuration & Compatability](Configuration)
+➡️ Next Page: [Configuration & Compatability](Configuration)
