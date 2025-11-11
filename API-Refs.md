@@ -34,7 +34,6 @@ Defines the ambient effects for an altar of this theme.
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|
 
 \
-\
 
 ### PowerBonus
 PowerBonus **(Object in** `bonuses` **list)**\
