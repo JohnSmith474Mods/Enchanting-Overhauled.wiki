@@ -1,6 +1,6 @@
 ### Player Guide
 
-* [Player Guider](Home)
+* [Welcome](Home)
   * [The Enchanting Altar](Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Tomes)
   * [The Enchant Menu](Enchant-Menu)
@@ -10,4 +10,7 @@
 
 ### Developer Guide
 
-* [Developer Guide](API-Docs)
+* [Documentation](API-Docs)
+  * [Core Concepts](Core-Concepts)
+  * [How to Create a New Theme](Creating-Themes)
+  * [How to Assign a Theme](Assigning-Themes)
