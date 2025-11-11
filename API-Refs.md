@@ -10,9 +10,7 @@ This file defines the theme itself.
 |`effects`|Optional<EffectData>|An optional object that defines the particle and sound effects for this theme.|
 
 _Hint: The JSON file format does **not** accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
-\
-\
-\
+***
 `PowerProvider` **(Object in** `power_providers` **list)**\
 Defines a single block type or tag that provides power.
 |Field|Type|Description|
@@ -21,9 +19,7 @@ Defines a single block type or tag that provides power.
 |`power`|Integer|The base amount of power this block provides.|
 |`bonuses`|Optional<List<PowerBonus>>|A list of conditional bonuses to apply to the base power.|
 
-
-\
-\
+***
 `EffectData` **(Object for** `effects` **field)**\
 Defines the ambient effects for an altar of this theme.
 |Field|Type|Description|
@@ -34,8 +30,6 @@ Defines the ambient effects for an altar of this theme.
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|\
 
 ***
-
-
 ### PowerBonus
 PowerBonus **(Object in** `bonuses` **list)**\
 This is a "dispatch codec," meaning the object's structure changes based on the value of its type field.
