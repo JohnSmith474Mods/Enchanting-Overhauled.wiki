@@ -1,6 +1,6 @@
-### Player Guide
+[Welcome](Home)
 
-* [Welcome](Home)
+### Players Handbook
   * [The Enchanting Altar](Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Tomes)
   * [The Enchant Menu](Enchant-Menu)
@@ -8,7 +8,7 @@
   * [Balance & Anvil Changes](Changes)
   * [Configuration](Configuration)
 
-### Developer Guide
+### Developer Documentation
 
 * [Documentation](API-Docs)
   * [Core Concepts](Core-Concepts)
