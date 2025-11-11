@@ -14,3 +14,6 @@
   * [Core Concepts](Core-Concepts)
   * [How to Create a New Theme](Creating-Themes)
   * [How to Assign a Theme](Assigning-Themes)
+
+### API Reference
+* [API Reference](API-Refs)
