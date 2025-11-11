@@ -1,12 +1,12 @@
 ### Player Guide
 
 * [Home](Home)
-* [The Enchanting Altar](Enchanting-Altar)
-* [Enchanting Tomes & Library Ruins](Tomes)
-* [The Enchant Menu](Enchant-Menu)
-* [Enchantment Themes](Enchantment-Themes)
-* [Balance & Anvil Changes](Changes)
-* [Configuration](Configuration)
+  * [The Enchanting Altar](Enchanting-Altar)
+  * [Enchanting Tomes & Library Ruins](Tomes)
+  * [The Enchant Menu](Enchant-Menu)
+  * [Enchantment Themes](Enchantment-Themes)
+  * [Balance & Anvil Changes](Changes)
+  * [Configuration](Configuration)
 
 ### Developer Guide
 
