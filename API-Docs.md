@@ -6,3 +6,4 @@ This documentation details the data-driven API for the Enchanting Overhauled mod
 * [Core Concepts](Core-Concepts)
 * [How to Create a New Theme](Creating-Themes)
 * [How to Assign a Theme](Assigning-Themes)
+* [How to Add/Override Descriptions](Adding-Descriptions)
