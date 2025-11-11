@@ -1,4 +1,4 @@
-# 1. Core Concepts
+# Core Concepts
 
 The API is split into two main data-driven parts:
 
