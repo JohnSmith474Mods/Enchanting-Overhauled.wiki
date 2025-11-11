@@ -35,7 +35,7 @@ Defines the ambient effects for an altar of this theme.
 
 \
 \
-PowerBonus **(Object in** `bonuses` **list)**\
+### PowerBonus **(Object in** `bonuses` **list)**\
 This is a "dispatch codec," meaning the object's structure changes based on the value of its type field.
 
 \
