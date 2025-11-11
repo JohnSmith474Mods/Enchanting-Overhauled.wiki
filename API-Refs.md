@@ -9,4 +9,4 @@ This file defines the theme itself.
 | `power_providers` | List<PowerProvider>  ||
 | `effects`         | Optional<EffectData> ||
 
-_Hint: The JSON file formatdoes not accept hexadecimal integers. It is recommended to convert a hexadecimal `0xFFFF80` representation to a decimal `16777088` represenetation._
+_Hint: The JSON file formatdoes not accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
