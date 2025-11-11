@@ -9,7 +9,7 @@ This file defines the theme itself.
 |`power_providers`|List<PowerProvider>|A list of objects that define which blocks grant enchanting power for this theme.|
 |`effects`|Optional<EffectData>|An optional object that defines the particle and sound effects for this theme.|
 
-_Hint: The JSON file formatdoes not accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
+_Hint: The JSON file format does **not** accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
 \
 \
 \
