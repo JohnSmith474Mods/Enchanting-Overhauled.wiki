@@ -1,4 +1,4 @@
-### [Players Handbook](Players-Handbook)
+### [Players Handbook](Home)
   * [The Enchanting Altar](Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Tomes)
   * [The Enchant Menu](Enchant-Menu)
