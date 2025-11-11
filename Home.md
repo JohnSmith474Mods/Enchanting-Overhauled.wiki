@@ -1,6 +1,6 @@
 ![alt](https://i.imgur.com/QGxO4s1.png)
 
-# Welcome to Enchanting Understood, the official wiki of Enchanting Overhauled!
+# Welcome to Enchanting Understood, the official Wiki of Enchanting Overhauled!
 
 Welcome, adventurer! You've noticed the world of enchanting has changed. The old table is gone, anvils work differently, and new, powerful items are hidden across the lands. This wiki is your guide to mastering the new **Enchanting Altar** and all its mechanics.
 
