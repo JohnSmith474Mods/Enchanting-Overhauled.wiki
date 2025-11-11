@@ -12,6 +12,7 @@ This file defines the theme itself.
 _Hint: The JSON file formatdoes not accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
 \
 \
+\
 `PowerProvider` **(Object in** `power_providers` **list)**
 Defines a single block type or tag that provides power.
 |Field|Type|Description|
