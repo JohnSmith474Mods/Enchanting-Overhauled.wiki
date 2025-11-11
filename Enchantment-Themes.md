@@ -32,4 +32,4 @@ Used for fire and nether-related enchantments (e.g., Fire Aspect, Fire Protectio
 * `Potted Wither Rose`: +3 power
 * `Soul Lantern`: +2 power
 
-➡️ Next Page: [5. The New Rules: Balance & Anvil Changes](Changes)
+➡️ Next Page: [5. Balance & Anvil Changes](Changes)
