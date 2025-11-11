@@ -1,6 +1,4 @@
-[Welcome](Home)
-
-### Players Handbook
+### [Players Handbook](Home)
   * [The Enchanting Altar](Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Tomes)
   * [The Enchant Menu](Enchant-Menu)
@@ -8,13 +6,10 @@
   * [Balance & Anvil Changes](Changes)
   * [Configuration](Configuration)
 
-### Developer Documentation
-
-* [Documentation](API-Docs)
+### [Developer Documentation](API-Docs)
   * [Core Concepts](Core-Concepts)
   * [How to Create a New Theme](Creating-Themes)
   * [How to Assign a Theme](Assigning-Themes)
   * [How to Add/Override Descriptions](Adding-Descriptions)
 
-### API Reference
-* [API Reference](API-Refs)
+### API Reference(API-Refs)
