@@ -79,3 +79,20 @@ Multiplies the base power by the integer value of a block state property.
 |-|-|-|
 |`type`|String|Must be `"multiply_by_block_state".`|
 |`property`|String|The name of the integer property to use as a multiplier (e.g., `"pickles"` for Sea Pickles, which returns 1-4).|
+
+***
+### Theme Assignment
+**Theme Assignment (**`data/<namespace>/enchantment_theme_assignments/<name>.json`**)**
+
+This file is a simple key-value map.
+* Key: The string Resource ID of an enchantment (e.g., `"minecraft:sharpness"`).
+* Value: The string Resource ID of a defined enchantment theme (e.g., `"my_mod:holy"`).
+
+Example: `data/my_mod/assignments/my_mod_enchants.json`
+```json
+{
+  "my_mod:holy_smite": "my_mod:holy",
+  "my_mod:unholy_smite": "enchanting_overhauled:nether",
+  "minecraft:silk_touch": "enchanting_overhauled:default"
+}
+```
