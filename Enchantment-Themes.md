@@ -1,4 +1,4 @@
-# 4. Enchantment Themes
+# Enchantment Themes
 
 Sometimes, an enchantment you want just won't appear, no matter how much you reroll ([`Turn a Page`](Enchant-Menu)). This is because some enchantments belong to specific `Enchantment Themes` and require special blocks nearby to "power" the [`Altar`](Getting-Started).
 
@@ -32,4 +32,4 @@ Used for fire and nether-related enchantments (e.g., Fire Aspect, Fire Protectio
 * `Potted Wither Rose`: +3 power
 * `Soul Lantern`: +2 power
 
-➡️ Next Page: [5. Balance & Anvil Changes](Changes)
+➡️ Next Page: [Balance & Anvil Changes](Changes)
