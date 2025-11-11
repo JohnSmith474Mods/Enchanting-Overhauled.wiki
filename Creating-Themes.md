@@ -8,9 +8,7 @@ File: `data/my_mod/enchantment_theme/holy.json`
 ```json
 {
   "name": {
-    "text": "Holy",
-    "italic": false,
-    "color": "yellow"
+    "text": "Holy"
   },
   "color_code": 16776960,
   "power_providers": [
