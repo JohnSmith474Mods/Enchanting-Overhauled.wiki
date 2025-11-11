@@ -35,7 +35,26 @@ PowerBonus **(Object in** `bonuses` **list)**\
 This is a "dispatch codec," meaning the object's structure changes based on the value of its type field.
 
 \
-**Type**: `add_if_block_state`
+**Type**: `add_if_block_state`\
 Adds a flat bonus if a block state property matches a value.
 |Field|Type|Description|
 |-|-|-|
+|`type`|String|Must be `"add_if_block_state"`.|
+|`property`|String|The name of the block state property (e.g., `"lit"`).|
+|`value`|String|The string value the property must have (e.g., `"true"`).|
+|`bonus`|Integer|The flat power bonus to add if the check passes.|
+
+**Type**: `count_items_in_inventory`\
+Counts items in a block's inventory (like a Chiseled Bookshelf or Chest) and adds power for each.
+|Field|Type|Description|
+|-|-|-|
+|`type`|String|Must be `"count_items_in_inventory"`.|
+|`items`|Item ID or Tag|An item ID (`"minecraft:book"`), list, or item tag (`"#minecraft:books"`) to count.|
+|`bonus_per_item`|Integer|The amount of power to add for each matching item.|
+
+**Type**: `multiply_by_block_state`\
+Multiplies the base power by the integer value of a block state property.
+|Field|Type|Description|
+|-|-|-|
+|`type`|String|Must be `"multiply_by_block_state".`|
+|`property`|String|The name of the integer property to use as a multiplier (e.g., `"pickles"` for Sea Pickles, which returns 1-4).|
