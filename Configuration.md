@@ -1,4 +1,4 @@
-# 6. Configuration & Datapacks
+# Configuration & Datapacks
 
 Many features of Enchanting Overhauled can be customized to your liking, from simple config changes to in-depth datapack-driven modifications.
 
