@@ -20,13 +20,14 @@ Defines a single block type or tag that provides power.
 |`blocks`|Block ID or Tag|A single block ID (`"minecraft:bookshelf"`), a list of IDs (`["id1", "id2"]`), or a block tag (`"#minecraft:logs"`).|
 |`power`|Integer|The base amount of power this block provides.|
 |`bonuses`|Optional<List<PowerBonus>>|A list of conditional bonuses to apply to the base power.|
-
-
-`EffectData` **(Object for** `effects` **field)**
+\
+\
+\
+`EffectData` **(Object for** `effects` **field)**\
 Defines the ambient effects for an altar of this theme.
 |Field|Type|Description|
 |-|-|-|
-|`iterations`|Integer|The display name of the theme.|
-|`chance`|Integer|An optional integer color code (e.g. `16777088` for yellow) used by the enchantments name in the GUI. If omitted, the name is not colored by the theme, allowing the GUI to control it.|
-|`particle`|Optional<ParticleEffectData>|A list of objects that define which blocks grant enchanting power for this theme.|
-|`sound`|Optional<SoundEffectData>|A list of objects that define which blocks grant enchanting power for this theme.|
+|`iterations`|Integer|The number of times to try and spawn an effect each tick.|
+|`chance`|Integer|The chance (as in "1 in X") for each iteration to succeed. 10 means a 1-in-10 (10%) chance per iteration.|
+|`particle`|Optional<ParticleEffectData>|An object defining the particle to spawn.|
+|`sound`|Optional<SoundEffectData>|An object defining the sound to play.|
