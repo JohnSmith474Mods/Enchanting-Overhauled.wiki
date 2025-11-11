@@ -8,3 +8,6 @@ The API is split into two main data-driven parts:
 
 2. **Theme Assignments**: These are JSON files that assign an existing theme to an existing enchantment. This allows you to map any enchantment (from vanilla or any mod) to any theme.
     * **Folder**: `data/<namespace>/enchantment_theme_assignments/`
+
+3. **Enchantment Descriptions**: These are entries in standard language JSON files (`en_us.json`) that provide a description for an enchantment in the Altar's GUI.
+    * **Folder**: `assets/<namespace>/lang/`
