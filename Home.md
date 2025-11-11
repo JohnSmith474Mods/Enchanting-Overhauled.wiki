@@ -11,9 +11,9 @@ If you're feeling lost, you're in the right place. **Be warned however, the wiki
   * _Learn about the new key item for enchanting and where to find it._
 * [The Enchant Menu](Enchant-Menu)
   * _A guide to the new UI for upgrading, transferring, and applying magic._
-* [Enchantment Themes](Powering-Your-Altar)
+* [Enchantment Themes](Enchantment-Themes)
   * _Stuck? Learn why some enchantments need special blocks to appear._
-* [Balance & Anvil Changes](The-New-Rules)
+* [Balance & Anvil Changes](Changes)
   * _Read about the new 3-enchant limit, compatibility changes, and how anvils have changed._
 * [Configuration](Configuration)
   * _Learn how to customize the mod to your liking._
