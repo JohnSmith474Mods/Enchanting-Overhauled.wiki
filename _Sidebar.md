@@ -4,7 +4,7 @@
 * [The Enchanting Altar](Enchanting-Altar)
 * [Enchanting Tomes & Library Ruins](Tomes)
 * [The Enchant Menu](Enchant-Menu)
-* [Enchantment themes](Enchantment-Themes)
+* [Enchantment Themes](Enchantment-Themes)
 * [Balance & Anvil Changes](Changes)
 * [Configuration](Configuration)
 
