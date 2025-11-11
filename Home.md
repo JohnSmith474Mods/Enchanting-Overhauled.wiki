@@ -5,9 +5,9 @@ Welcome, adventurer! You've noticed the world of enchanting has changed. The old
 If you're feeling lost, you're in the right place. **Be warned however, the wiki will spoil the mod**. Let's begin!
 
 **Navigation**
-* [The Enchanting Altar](Getting-Started)
+* [The Enchanting Altar](Enchanting-Altar)
   * _Start here! Learn about the block that replaces the Enchanting Table._
-* [Enchanted Tomes & Library Ruins](Your-First-Tome)
+* [Enchanted Tomes & Library Ruins](Tomes)
   * _Learn about the new key item for enchanting and where to find it._
 * [The Enchant Menu](Using-The-Altar)
   * _A guide to the new UI for upgrading, transferring, and applying magic._
