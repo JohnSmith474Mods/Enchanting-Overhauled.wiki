@@ -9,7 +9,7 @@ If you're feeling lost, you're in the right place. **Be warned however, the wiki
   * _Start here! Learn about the block that replaces the Enchanting Table._
 * [Enchanted Tomes & Library Ruins](Tomes)
   * _Learn about the new key item for enchanting and where to find it._
-* [The Enchant Menu](Using-The-Altar)
+* [The Enchant Menu](Enchant-Menu)
   * _A guide to the new UI for upgrading, transferring, and applying magic._
 * [Enchantment Themes](Powering-Your-Altar)
   * _Stuck? Learn why some enchantments need special blocks to appear._
