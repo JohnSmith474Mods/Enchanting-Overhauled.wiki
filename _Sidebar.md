@@ -4,8 +4,8 @@
 * [The Enchanting Altar](Enchanting-Altar)
 * [Enchanting Tomes & Library Ruins](Tomes)
 * [The Enchant Menu](Enchant-Menu)
-* [Powering Your Altar](Powering-Your-Altar)
-* [The New Rules](The-New-Rules)
+* [Enchantment themes](Enchantment-Themes)
+* [Balance & Anvil Changes](Changes)
 * [Configuration](Configuration)
 
 ### Developer Guide
