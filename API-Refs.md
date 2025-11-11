@@ -32,3 +32,14 @@ Defines the ambient effects for an altar of this theme.
 |`chance`|Integer|The chance (as in "1 in X") for each iteration to succeed. 10 means a 1-in-10 (10%) chance per iteration.|
 |`particle`|Optional<ParticleEffectData>|An object defining the particle to spawn.|
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|
+
+\
+\
+PowerBonus **(Object in** `bonuses` **list)**\
+This is a "dispatch codec," meaning the object's structure changes based on the value of its type field.
+
+\
+  **Type**: `add_if_block_state`
+  Adds a flat bonus if a block state property matches a value.
+  |Field|Type|Description|
+  |-|-|-|
