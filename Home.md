@@ -1,4 +1,4 @@
-![alt](https://i.imgur.com/nj5UPPk.png)
+![alt](https://i.imgur.com/QGxO4s1.png)
 
 # Welcome to the Enchanting Understood, the official wiki of Enchanting Overhauled!
 
