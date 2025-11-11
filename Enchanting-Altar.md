@@ -51,4 +51,4 @@ Keep children and pets clear of the Altar and any nearby books or enchanting app
 
 You have been warned.
 
-➡️ Next Page: [2. Enchanted Tomes & Library Ruins](Tomes)
+➡️ Next Page: [Enchanted Tomes & Library Ruins](Tomes)
