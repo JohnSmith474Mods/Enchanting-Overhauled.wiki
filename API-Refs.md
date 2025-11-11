@@ -22,6 +22,7 @@ Defines the ambient effects for an altar of this theme.
 |`particle`|Optional<ParticleEffectData>|An object defining the particle to spawn.|
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|\
 
+\
 `ParticleEffectData` **(Object for** `particle` **field)**
 |Field|Type|Description|
 |-|-|-|
