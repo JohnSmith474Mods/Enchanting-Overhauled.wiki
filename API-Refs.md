@@ -65,6 +65,7 @@ Adds a flat bonus if a block state property matches a value.
 |`value`|String|The string value the property must have (e.g., `"true"`).|
 |`bonus`|Integer|The flat power bonus to add if the check passes.|
 
+\
 **Type**: `count_items_in_inventory`\
 Counts items in a block's inventory (like a Chiseled Bookshelf or Chest) and adds power for each.
 |Field|Type|Description|
@@ -73,6 +74,7 @@ Counts items in a block's inventory (like a Chiseled Bookshelf or Chest) and add
 |`items`|Item ID or Tag|An item ID (`"minecraft:book"`), list, or item tag (`"#minecraft:books"`) to count.|
 |`bonus_per_item`|Integer|The amount of power to add for each matching item.|
 
+\
 **Type**: `multiply_by_block_state`\
 Multiplies the base power by the integer value of a block state property.
 |Field|Type|Description|
