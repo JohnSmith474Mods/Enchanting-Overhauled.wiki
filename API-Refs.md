@@ -32,6 +32,7 @@ Defines the ambient effects for an altar of this theme.
 |`chance`|Integer|The chance (as in "1 in X") for each iteration to succeed. 10 means a 1-in-10 (10%) chance per iteration.|
 |`particle`|Optional<ParticleEffectData>|An object defining the particle to spawn.|
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|\
+\
 
 ### PowerBonus
 PowerBonus **(Object in** `bonuses` **list)**\
