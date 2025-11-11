@@ -21,7 +21,7 @@ Defines a single block type or tag that provides power.
 |`power`|Integer|The base amount of power this block provides.|
 |`bonuses`|Optional<List<PowerBonus>>|A list of conditional bonuses to apply to the base power.|
 
-\
+
 \
 \
 `EffectData` **(Object for** `effects` **field)**\
