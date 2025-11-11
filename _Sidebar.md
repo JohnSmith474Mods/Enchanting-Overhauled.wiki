@@ -1,6 +1,6 @@
 ### Player Guide
 
-* [Home](Home)
+* [Player Guider](Home)
   * [The Enchanting Altar](Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Tomes)
   * [The Enchant Menu](Enchant-Menu)
@@ -10,4 +10,4 @@
 
 ### Developer Guide
 
-* [API Documentation](API-Docs)
+* [Developer Guide](API-Docs)
