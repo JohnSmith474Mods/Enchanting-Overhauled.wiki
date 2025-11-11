@@ -30,6 +30,27 @@ Defines the ambient effects for an altar of this theme.
 |`sound`|Optional<SoundEffectData>|An object defining the sound to play.|\
 
 ***
+Effect Data Records
+`ParticleEffectData` **(Object for** `particle` **field)**
+|Field|Type|Description|
+|-|-|-|
+|`effect`|Particle ID|The resource ID of the particle (e.g., `"minecraft:soul"`).|
+|`velocity`|Vec3d`[x,y,z]`|Base velocity vector.|
+|`velovity_variance`|Vec3d`[x,y,z]`|Random variance added to the velocity.|
+|`offset`|Vec3d`[x,y,z]`|Base spawn offset from the block's center/spawn point.|
+|`offset_variance`|Vec3d`[x,y,z]`|Random variance added to the offset.|
+
+\
+`SoundEffectData` **(Object for** `sound` **field)**
+|Field|Type|Description|
+|-|-|-|
+|`effect`|Sound ID|The resource ID of the sound event (e.g., `"minecraft:particle.soul_escape"`).|
+|`volume`|Float|The base volume (1.0 is default).|
+|`volume_variance`|Float|Random variance added to the volume.|
+|`pitch`|Float|The base pitch (1.0 is default).|
+|`pitch_variance`|Float|Random variance added to the pitch.|
+
+***
 ### PowerBonus
 PowerBonus **(Object in** `bonuses` **list)**\
 This is a "dispatch codec," meaning the object's structure changes based on the value of its type field.
