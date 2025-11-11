@@ -1,0 +1,1 @@
+Found a bug and wish to report it? Visit the [issue tracker](https://github.com/JohnSmith474Mods/Enchanting-Overhauled/issues)!
