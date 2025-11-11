@@ -12,8 +12,15 @@ This file defines the theme itself.
 _Hint: The JSON file formatdoes not accept hexadecimal integers. It is recommended to convert a hexadecimal_ `0xFFFF80` _representations to a decimal_ `16777088` _representations._
 
 
+
+
 `PowerProvider` **(Object in** `power_providers` **list)**
 Defines a single block type or tag that provides power.
+|Field|Type|Description|
+|-|-|-|
+|`blocks`|Block ID or Tag|A single block ID (`"minecraft:bookshelf"`), a list of IDs (`["id1", "id2"]`), or a block tag (`"#minecraft:logs"`).|
+|`power`|Integer|The base amount of power this block provides.|
+|`bonuses`|Optional<List<PowerBonus>>|A list of conditional bonuses to apply to the base power.|
 
 
 `EffectData` **(Object for** `effects` **field)**
