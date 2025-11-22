@@ -1,5 +1,3 @@
-# The New Rules: Balance & Anvil Changes
-
 The new enchanting system also comes with a host of balance changes and a complete rework of the anvil.
 
 ### The Anvil is Now Mundane
