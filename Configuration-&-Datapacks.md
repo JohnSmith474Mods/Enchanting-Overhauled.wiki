@@ -13,6 +13,7 @@ Here, you can change values like the max enchantment level, XP curve, protection
 
 After saving your changes, you can use the `/reload` command in-game to apply them immediately without restarting.
 
+### Configuration Screen
 If you are playing on NeoForge or have the Mod Menu mod installed, you can instead navigate to the mods Config Screen, and make your changes in the game. Note that some config changes require a manual `/reload`.
 
 ### Developer & Modpack API
