@@ -1,6 +1,6 @@
 ### [Player's Handbook](Home)
   * [The Enchanting Altar](Enchanting-Altar)
-  * [Enchanting Tomes & Library Ruins](Tomes)
+  * [Enchanting Tomes & Library Ruins](Enchanted-Tomes-&-Library-Ruins)
   * [The Enchant Menu](Enchant-Menu)
   * [Enchantment Themes](Enchantment-Themes)
   * [Balance & Anvil Changes](Changes)
