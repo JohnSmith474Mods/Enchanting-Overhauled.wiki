@@ -27,5 +27,6 @@ Using datapacks, you can:
 * Add custom particle and sound effects to your themes.
 * Assign themes to any enchantment, including those from other mods.
 * Add or change enchantment descriptions.
+* Add or change loot tables to inject tomes into.
 
 For a complete guide on how to use the API, please see the [API Documentation](API-Docs).
