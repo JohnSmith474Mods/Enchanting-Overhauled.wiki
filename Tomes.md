@@ -24,7 +24,6 @@ Enchanted Tomes are rare artifacts. Look for them in the following locations:
 **Uncommon Loot (20% Chance):**
 * Simple Dungeon
 * Desert Pyramid
-* New Structure: `Library Ruins`
 
 
 Archaeologists have uncovered new `Library Ruins` across the overworld. These structures are made of four main sections and are excellent places to hunt for Tomes.
