@@ -38,6 +38,6 @@ Loot: Once inside, you will find a loot chest left from the entrance. It has a `
 
 Library: Contains bookshelves and connects to the Magic section. Sometimes, you can even find a lectern at the right side from the entrance.
 
-Magic: This is the final section a chance to spawn an Enchanting Altar. On rare occasions (`5%` chance), the Altar will be activated and already have an Enchanted Tome on it for you to take.
+Magic: This is the final section with a chance to generate an Enchanting Altar. On rare occasions (`5%` chance), the Altar will be activated and already have an Enchanted Tome on it for you to take.
 
 ➡️ Next Page: [The Enchant Menu GUI](Enchant-Menu)
