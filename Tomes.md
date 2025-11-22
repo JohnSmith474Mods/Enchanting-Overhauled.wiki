@@ -33,7 +33,7 @@ Archaeologists have uncovered new `Library Ruins` across the overworld. These st
 
 Entrance: Although the ruins are usually on the brink of collapsing, they still feature a dedicated entrance area. If you do not wish to break in forcefully, look for the entrance at the wall opposite to the bell tower.
 
-Loot: Once inside, you will find a loot chest left from the entrance. It has a `5%` chance to generate an `Enchanted Tome`. It also generates a rich assortment of enchanting related loot.
+Loot: Once inside, you will find a loot chest left from the entrance. It has a `1 in 6` chance to generate an `Enchanted Tome`. It also generates a rich assortment of enchanting related loot.
 
   ![alt](https://i.imgur.com/RJnBL4f.png)
 
