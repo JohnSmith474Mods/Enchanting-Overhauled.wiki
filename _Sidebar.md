@@ -12,4 +12,4 @@
   * [How to Assign a Theme](Assigning-Themes)
   * [How to Add/Override Descriptions](Adding-Descriptions)
 
-### [API Reference](API-References)
+### [API Reference](API-Reference)
