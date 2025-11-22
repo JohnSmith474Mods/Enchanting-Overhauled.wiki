@@ -11,5 +11,6 @@
   * [Creating Themes](Creating-Themes)
   * [Assigning Themes](Assigning-Themes)
   * [Adding Descriptions](Adding-Descriptions)
+  * [Adding Loot Tables](Loot-Tables)
 
 ### [API Reference](API-Reference)
