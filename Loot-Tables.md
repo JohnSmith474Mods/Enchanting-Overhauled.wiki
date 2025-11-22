@@ -95,4 +95,4 @@ This file is a simple map, which assigns a loot table a rarity:
 
 The files of all namespaces are then merged during runtime.
 
-To change the default loot table injections of Enchanting Overhauled, you must overwrite the default.json by creating a `default.json` file in your data packs `data/enchanting_overhauled/loot_injections/` folder.
+To change the default loot table injections of Enchanting Overhauled, you must overwrite the default.json by creating a `default.json` file in your data pack's `data/enchanting_overhauled/loot_injections/` folder.
