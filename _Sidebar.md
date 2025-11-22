@@ -4,7 +4,7 @@
   * [The Enchant Menu](The-Enchant-Menu)
   * [Enchantment Themes](Enchantment-Themes)
   * [Balance & Anvil Changes](Balance-&-Anvil-Changes)
-  * [Configuration](Configuration)
+  * [Configuration & Datapacks](Configuration-&-Datapacks)
 
 ### [Developer Documentation](API-Documentation)
   * [Core Concepts](Core-Concepts)
