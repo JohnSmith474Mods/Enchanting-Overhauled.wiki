@@ -1,5 +1,3 @@
-# Enchantment Themes
-
 Sometimes, an enchantment you want just won't appear, no matter how much you reroll ([`Turn a Page`](Enchant-Menu)). This is because some enchantments belong to specific `Enchantment Themes` and require special blocks nearby to "power" the [`Altar`](Getting-Started).
 
 To get enchantments from a specific theme, you must place its corresponding power-source blocks near the [`Altar`](Getting-Started), within the same area as vanilla bookshelves (a 5x5 area, 2 blocks high).
