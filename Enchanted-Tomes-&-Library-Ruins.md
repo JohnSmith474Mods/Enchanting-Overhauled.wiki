@@ -1,4 +1,3 @@
-# Enchanted Tomes & Library Ruins
 The key to the new enchanting system is the `Enchanted Tome`. This item is the catalyst which channels the Altars power and serves as a powerful, reusable tool for enchanting.
  
 ### What are Enchanted Tomes?
