@@ -7,15 +7,15 @@ Welcome, adventurer! You've noticed the world of enchanting has changed. The old
 If you're feeling lost, you're in the right place. **Be warned however, the wiki will spoil the mod**. Let's begin!
 
 **Navigation**
-* [The Enchanting Altar](Enchanting-Altar)
+* [The Enchanting Altar](The-Enchanting-Altar)
   * _Start here! Learn about the block that replaces the Enchanting Table._
-* [Enchanted Tomes & Library Ruins](Tomes)
+* [Enchanted Tomes & Library Ruins](Enchanted-Tomes-&-Library-Ruins)
   * _Learn about the new key item for enchanting and where to find it._
-* [The Enchant Menu](Enchant-Menu)
+* [The Enchant Menu](The-Enchant-Menu)
   * _A guide to the new UI for upgrading, transferring, and applying magic._
 * [Enchantment Themes](Enchantment-Themes)
   * _Stuck? Learn why some enchantments need special blocks to appear._
-* [Balance & Anvil Changes](Changes)
+* [Balance & Anvil Changes](Balance-&-Anvil-Changes)
   * _Read about the new 3-enchant limit, compatibility changes, and how anvils have changed._
 * [Configuration](Configuration)
   * _Learn how to customize the mod to your liking._
