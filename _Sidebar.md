@@ -6,10 +6,10 @@
   * [Balance & Anvil Changes](Changes)
   * [Configuration](Configuration)
 
-### [Developer Documentation](API-Docs)
+### [Developer Documentation](API-Documentation)
   * [Core Concepts](Core-Concepts)
   * [How to Create a New Theme](Creating-Themes)
   * [How to Assign a Theme](Assigning-Themes)
   * [How to Add/Override Descriptions](Adding-Descriptions)
 
-### [API Reference](API-Refs)
+### [API Reference](API-References)
