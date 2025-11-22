@@ -13,22 +13,17 @@ The key to the new enchanting system is the `Enchanted Tome`. This item is the c
 
 Enchanted Tomes are rare artifacts. Look for them in the following locations:
 
-**Rare Loot (5% Chance):**
+**Rare Loot (50% Chance):**
 * Ancient City
 * Bastion Treasure
-* Desert Pyramid
 * End City
 * Stronghold Library
 * Woodland Mansion
 
 
-**Uncommon Loot (1% Chance):**
+**Uncommon Loot (15% Chance):**
 * Simple Dungeon
-* Desert Pyramid Archaeology
-* Desert Well Archaeology
-* Warm Ocean Ruin Archaeology
-* Cold Ocean Ruin Archaeology
-* Trail Ruins Rare Archaeology
+* Desert Pyramid
 * New Structure: `Library Ruins`
 
 
