@@ -9,3 +9,9 @@ The API is split into two main data-driven parts:
 
 3. **Enchantment Descriptions**: These are entries in standard language JSON files (`en_us.json`) that provide a description for an enchantment in the Altar's GUI.
     * **Folder**: `assets/<namespace>/lang/`
+
+4. **Loot Tables**: These are JSON files which tell Enchanting Overhauled into which loot tables it should inject Enchanted Tomes with a flat percentage chance, which can be edited in the config file.
+* NeoForge:
+    * **Folder**: ``
+* Fabric:
+    * **Folder**: ``
