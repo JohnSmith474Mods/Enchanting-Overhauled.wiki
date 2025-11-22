@@ -29,4 +29,4 @@ Using datapacks, you can:
 * Add or change enchantment descriptions.
 * Add or change loot tables to inject tomes into.
 
-For a complete guide on how to use the API, please see the [API Documentation](API-Docs).
+For a complete guide on how to use the API, please see the [API Documentation](API-Documentation).
