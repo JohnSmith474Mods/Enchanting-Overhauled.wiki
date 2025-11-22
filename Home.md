@@ -17,5 +17,5 @@ If you're feeling lost, you're in the right place. **Be warned however, the wiki
   * _Stuck? Learn why some enchantments need special blocks to appear._
 * [Balance & Anvil Changes](Balance-&-Anvil-Changes)
   * _Read about the new 3-enchant limit, compatibility changes, and how anvils have changed._
-* [Configuration](Configuration-&-Datapacks)
+* [Configuration & Datapacks](Configuration-&-Datapacks)
   * _Learn how to customize the mod to your liking._
