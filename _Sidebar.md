@@ -8,8 +8,8 @@
 
 ### [Developer Documentation](API-Documentation)
   * [Core Concepts](Core-Concepts)
-  * [How to Create a New Theme](Creating-Themes)
-  * [How to Assign a Theme](Assigning-Themes)
-  * [How to Add/Override Descriptions](Adding-Descriptions)
+  * [Creating Themes](Creating-Themes)
+  * [Assigning Themes](Assigning-Themes)
+  * [Adding Descriptions](Adding-Descriptions)
 
 ### [API Reference](API-Reference)
