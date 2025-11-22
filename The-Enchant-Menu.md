@@ -1,5 +1,3 @@
-# The Enchant Menu GUI
-
 Right-clicking an Activated Altar (one with a Tome placed on it) will open the new Enchant Menu. This is where all enchanting, transferring, and upgrading now takes place.
 
 ### The GUI Layout
