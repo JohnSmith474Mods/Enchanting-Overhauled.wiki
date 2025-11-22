@@ -1,9 +1,9 @@
 ### [Player's Handbook](Home)
-  * [The Enchanting Altar](Enchanting-Altar)
+  * [The Enchanting Altar](The-Enchanting-Altar)
   * [Enchanting Tomes & Library Ruins](Enchanted-Tomes-&-Library-Ruins)
-  * [The Enchant Menu](Enchant-Menu)
+  * [The Enchant Menu](The-Enchant-Menu)
   * [Enchantment Themes](Enchantment-Themes)
-  * [Balance & Anvil Changes](Changes)
+  * [Balance & Anvil Changes](Balance-&-Anvil-Changes)
   * [Configuration](Configuration)
 
 ### [Developer Documentation](API-Documentation)
