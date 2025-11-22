@@ -1,5 +1,3 @@
-# How to Add/Override Descriptions
-
 You can add new descriptions for your own enchantments or override existing ones by adding keys to any standard resource pack language file (`like assets/<namespace>/lang/en_us.json`).
 
 The mod constructs the description key by appending `.desc` to the enchantment's translation key.
