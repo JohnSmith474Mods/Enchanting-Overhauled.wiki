@@ -11,8 +11,8 @@ The API is split into two main data-driven parts:
     * **Folder**: `assets/<namespace>/lang/`
 
 4. **Loot Tables**: These are JSON files which tell Enchanting Overhauled into which loot tables it should inject Enchanted Tomes with a flat percentage chance, which can be edited in the config file.
-* NeoForge:
+* The NeoForge version uses global loot modifiers:
     * **Folder**: `data/<namespace>/loot_modifiers/`
     * **File**: `data/neoforge/loot_modifiers/global_loot_modifiers.json`
-* Fabric:
+* The Fabric version implements a custom assignment map:
     * **Folder**: `data/<namespace>/loot_injections/`
