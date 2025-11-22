@@ -1,5 +1,3 @@
-# Getting Started: The Enchanting Altar
-
 The vanilla Enchanting Table has been removed. Its replacement is the Enchanting Altar, a new block that serves as your central hub for all magical enhancements.
 
 ### Crafting Your Altar
