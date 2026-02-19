@@ -13,7 +13,7 @@ File: `data/my_mod/enchantment_theme_assignments/holy_enchantments.json`
   "minecraft:fire_aspect": "enchanting_overhauled:nether"
 }
 ```
-## 2.1
+## 2.1+
 From mod version 2.1 and onward, assigning themes is done via minecrafts tag system. Each theme you defined requires its own tag file. The name of the file must be the themes name.
 
 File: `data/my_mod/tags/enchantment/theme/holy.json`
