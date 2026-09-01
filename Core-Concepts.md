@@ -1,4 +1,4 @@
-The API is split into two main data-driven parts:
+The API is split into four main data-driven parts:
 
 1. **Enchantment Themes**: These are JSON files that define a theme. A theme consists of a name, a color, a list of blocks that provide power, and optional particle/sound effects.
     * **Registry**: minecraft:enchantment_theme
