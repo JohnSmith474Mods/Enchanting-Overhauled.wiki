@@ -1,21 +1,16 @@
-![alt](https://i.imgur.com/QGxO4s1.png)
+![Enchanting Overhauled Banner](https://i.imgur.com/QGxO4s1.png)
 
 # Welcome to Enchanting Understood, the official Wiki of Enchanting Overhauled!
 
-Welcome, adventurer! You've noticed the world of enchanting has changed. The old table is gone, anvils work differently, and new, powerful items are hidden across the lands. This wiki is your guide to mastering the new **Enchanting Altar** and all its mechanics.
+Welcome, adventurer! You've noticed the world of enchanting has changed. The old RNG table is gone, anvils have been severed from the arcane, lecterns hum with forbidden logic puzzles, and ancient books now soar through ruined libraries defending their knowledge. Built atop **Enchantment Core** and **Config Overhauled** for **Fabric**, **Forge**, and **NeoForge**, Enchanting Overhauled reimagines Minecraft's magic progression from the ground up.
 
-If you're feeling lost, you're in the right place. **Be warned however, the wiki will spoil the mod**. Let's begin!
+If you're feeling lost, you're in the right place. **Be warned, however: this wiki will spoil the mod's mechanics and secrets.** Let's begin!
 
-**Navigation**
-* [The Enchanting Altar](The-Enchanting-Altar)
-  * _Start here! Learn about the block that replaces the Enchanting Table._
-* [Enchanted Tomes & Library Ruins](Enchanted-Tomes-&-Library-Ruins)
-  * _Learn about the new key item for enchanting and where to find it._
-* [The Enchant Menu](The-Enchant-Menu)
-  * _A guide to the new UI for upgrading, transferring, and applying magic._
-* [Enchantment Themes](Enchantment-Themes)
-  * _Stuck? Learn why some enchantments need special blocks to appear._
-* [Balance & Anvil Changes](Balance-&-Anvil-Changes)
-  * _Read about the new 3-enchant limit, compatibility changes, and how anvils have changed._
-* [Configuration & Datapacks](Configuration-&-Datapacks)
-  * _Learn how to customize the mod to your liking._
+## Navigation
+
+* **[Player's Handbook](player's-handbook)**
+  * *Start here! Master the Enchanting Altar, Lectern Scribing, Enchantment Themes, Schools of Magic, Flying Book entities, structures, balance changes, built-in packs, and in-game configuration.*
+* **[Developer Documentation](developer-documentation)**
+  * *Practical guides for modders and modpack creators: build custom Themes, Magic Schools, Enchant Recipes, AI Spells, dynamic descriptions, cross-platform loot injections, and procedural worldgen processors.*
+* **[API Reference](api-reference)**
+  * *Exhaustive DFU codec schemas, field defaults, custom loot functions, structure processors, Enchantment Core extensions, and registry tags.*
