@@ -15,7 +15,7 @@ Sometimes an enchantment you want will never appear at your Altar, no matter how
 * **Creative Debug Catalyst:** Placing a `minecraft:structure_void` in the bookshelf ring grants full `max_enchanting_power` and activates **every Theme simultaneously** for testing.
 
 <p align="center">
-  <img src="https://i.imgur.com/hJ20VdR.png" alt="Themed Enchanting Altar Setup Animation" width="420"><br>
+  <img src="https://i.imgur.com/YJSZlMn.gif" alt="Themed Enchanting Altar Setup Animation" width="420"><br>
   <em><strong>Figure 1:</strong> Animated isometric render of an Enchanting Altar surrounded by themed power providers—including a Chiseled Bookshelf with Enchanted Books, lit Purple Candles, TNT, Heavy Core, Blue Ice, Brewing Stand, Cobweb, Sponge, Potted Torchflower, and Potted Wither Rose—channeling arcane runes into the Altar.</em>
 </p>
 
