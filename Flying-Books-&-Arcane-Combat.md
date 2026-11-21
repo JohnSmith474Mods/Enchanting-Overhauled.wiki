@@ -80,11 +80,6 @@ Unprovoked **Enchanted Tomes** can be bartered with to enchant gear or conjure t
 
 If the Tome cannot find any compatible enchantment for the catalyst, it spits both items back out and enters a 15-second cooldown.
 
-<p align="center">
-  <img src="https://i.imgur.com/yllnICg.png" alt="Enchanted Tome Telekinetic Bartering Animation" width="320"><br>
-  <em><strong>Figure 2:</strong> Animated isometric render of an Enchanted Tome mid-barter, orbiting a Lapis Lazuli fuel item and a Netherite Sword catalyst.</em>
-</p>
-
 ---
 
 ## Combat Mechanics: Magic Missiles, Mirages & AI Spells
